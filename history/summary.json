@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/datameet.org.ico",
     "slug": "data-meet",
     "status": "down",
-    "uptime": "72.16%",
+    "uptime": "72.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,8 @@
     "timeMonth": 45686,
     "timeYear": 39974,
     "dailyMinutesDown": {
-      "2026-11-28": 1209,
+      "2026-11-29": 73,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -379,8 +380,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ssup.uidai.gov.in.ico",
     "slug": "aadhaar-login",
     "status": "down",
-    "uptime": "39.09%",
+    "uptime": "39.08%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 1209,
+      "2026-11-29": 73,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -763,8 +764,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/portal2.passportindia.gov.in.ico",
     "slug": "passport-user-registration-page",
     "status": "down",
-    "uptime": "81.86%",
+    "uptime": "81.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "1.24%",
+    "uptimeYear": "1.18%",
     "time": 3257,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 2377,
+    "timeYear": 2358,
     "dailyMinutesDown": {
-      "2026-11-28": 1209,
+      "2026-11-29": 73,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -1152,16 +1153,16 @@
     "url": "https://services.gst.gov.in/services/login",
     "icon": "https://icons.duckduckgo.com/ip3/services.gst.gov.in.ico",
     "slug": "gst-login-page",
-    "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "87.46%",
-    "uptimeMonth": "89.90%",
-    "uptimeYear": "95.72%",
+    "status": "up",
+    "uptime": "99.26%",
+    "uptimeDay": "78.92%",
+    "uptimeWeek": "84.50%",
+    "uptimeMonth": "89.71%",
+    "uptimeYear": "95.66%",
     "time": 1672,
-    "timeDay": 1507,
-    "timeWeek": 1450,
-    "timeMonth": 1539,
+    "timeDay": 1589,
+    "timeWeek": 1471,
+    "timeMonth": 1542,
     "timeYear": 1652,
     "dailyMinutesDown": {
       "2026-02-19": 49,
@@ -1284,7 +1285,8 @@
       "2026-11-26": 386,
       "2026-11-25": 213,
       "2026-11-27": 198,
-      "2026-11-28": 5
+      "2026-11-29": 67,
+      "2026-11-28": 236
     }
   },
   {
@@ -1304,7 +1306,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 1209,
+      "2026-11-29": 73,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -1667,8 +1670,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -1686,9 +1688,10 @@
     "timeDay": 14,
     "timeWeek": 30,
     "timeMonth": 24,
-    "timeYear": 283,
+    "timeYear": 282,
     "dailyMinutesDown": {
-      "2026-11-28": 1209,
+      "2026-11-29": 73,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -2051,8 +2054,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   }
 ]
