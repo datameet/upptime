@@ -1,7 +1,7 @@
 url: https://services.gst.gov.in/services/login
-status: up
-code: 200
-responseTime: 1604
-lastUpdated: 2027-01-01T03:33:43.550Z
+status: down
+code: 503
+responseTime: 1452
+lastUpdated: 2027-01-01T21:52:52.862Z
 startTime: 2021-01-04T12:29:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
